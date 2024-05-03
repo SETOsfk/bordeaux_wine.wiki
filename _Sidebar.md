@@ -1,1 +1,0 @@
-![breakfast at tiffanys black aesthetic old money dark feminine vs model nyc luxury lana del rey ultraviolence wine fancy](https://github.com/SETOsfk/wine_analysis/assets/110775241/1a227490-7da4-4e92-84df-c43083946008)
