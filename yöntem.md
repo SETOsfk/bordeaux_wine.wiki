@@ -1,7 +1,7 @@
 Bir şarap verisi üzerinde çalışırken kullanılabilecek yöntemlerin belirlenmesi ve uygulanması, verinin analizi ve tahmin modellerinin geliştirilmesi açısından kritiktir. İşte bu bağlamda yöntem bölümünde yer alabilecek adımlar:
 1. Veri Toplama ve Hazırlık:
 
-.Bordeaux şaraplarının 2000-2016 yılları arasındaki incelemelerinin toplanması.
+Bordeaux şaraplarının 2000-2016 yılları arasındaki incelemelerinin toplanması.
 .İncelemelerin Wine Spectator'dan(bir amerikan şarap dergisi) toplanması ve metin tabanlı yorumların sayısal verilere dönüştürülmesi.
 .Verilerin "computational wine wheel" (hesaplamalı şarap çarkı) kullanılarak makine diline dönüştürülmesi.
 
