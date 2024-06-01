@@ -2,28 +2,27 @@ Bir şarap verisi üzerinde çalışırken kullanılabilecek yöntemlerin belirl
 1. Veri Toplama ve Hazırlık:
 
 Bordeaux şaraplarının 2000-2016 yılları arasındaki incelemelerinin toplanması.
-.İncelemelerin Wine Spectator'dan(bir amerikan şarap dergisi) toplanması ve metin tabanlı yorumların sayısal verilere dönüştürülmesi.
-.Verilerin "computational wine wheel" (hesaplamalı şarap çarkı) kullanılarak makine diline dönüştürülmesi.
+İncelemelerin Wine Spectator'dan(bir amerikan şarap dergisi) toplanması ve metin tabanlı yorumların sayısal verilere dönüştürülmesi. Verilerin "computational wine wheel" (hesaplamalı şarap çarkı) kullanılarak makine diline dönüştürülmesi.
 
 2.Veri Dönüştürme:
-.Şarap incelemelerindeki kelimelerin sayısal değerlere dönüştürülmesi.
+Şarap incelemelerindeki kelimelerin sayısal değerlere dönüştürülmesi.
 
 3.Veri Bölme:
-.Verinin eğitim ve test setlerine bölünmesi
+Verinin eğitim ve test setlerine bölünmesi
 
 4.Model Seçimi ve Eğitimi:
-.Farklı makine öğrenimi algoritmalarının kullanılması ve karşılaştırılması (Naive Bayes, SVM, Lojistik Regresyon, GBM, LDA, Decision Tree).
-.Modellerin hiperparametre optimizasyonu ve çapraz doğrulama (cross-validation) kullanılarak eğitilmesi.
+Farklı makine öğrenimi algoritmalarının kullanılması ve karşılaştırılması (Naive Bayes, SVM, Lojistik Regresyon, GBM, LDA, Decision Tree).
+Modellerin hiperparametre optimizasyonu ve çapraz doğrulama (cross-validation) kullanılarak eğitilmesi.
 
 5.Model Değerlendirme:
-.Modellerin doğruluk, kesinlik değerlendirilmesi.
-.Modellerin performanslarının karşılaştırılması.
+Modellerin doğruluk, kesinlik değerlendirilmesi.
+Modellerin performanslarının karşılaştırılması.
 
 6.Sonuçların Yorumlanması:
-.En iyi performansı gösteren modelin belirlenmesi.
-.Bu modelin kullanılarak şarap kalitesini belirleyen önemli özelliklerin yorumlanması.
+En iyi performansı gösteren modelin belirlenmesi.
+Bu modelin kullanılarak şarap kalitesini belirleyen önemli özelliklerin yorumlanması.
 
-Kullanılan Modeller
+Kullanılan Modeller;
 
 
 1.AdaBoost (Adaptive Boosting):
@@ -33,16 +32,16 @@ Zayıf öğrenicileri güçlü bir modele dönüştürerek sınıflandırma doğ
 Yüksek boyutlu verilerde etkili olup, sınıflar arasında en iyi ayrımı yapan hiper düzlemi bulur.
 
 3.Lojistik Regresyon:
-İkili sınıflandırma problemlerinde yaygın olarak kullanılır.Şarapların 90+ veya 89- olarak sınıflandırılmasında basit ve etkili bir yöntemdir.
+İkili sınıflandırma problemlerinde yaygın olarak kullanılır. Şarapların 90+ veya 89- olarak sınıflandırılmasında basit ve etkili bir yöntemdir.
 
 4.Gradient Boosting Machine (GBM):
 Ağaç tabanlı modellerin doğruluğunu artırmak için kullanılır. Overfitting'i minimize ederek yüksek performans sağlar.
 
 5.Linear Discriminant Analysis (LDA):
-Sınıflar arasındaki farkı maximize ederek iyi bir sınıflandırma performansı sunar. Özellikle şarap kalitesini belirleyen temel özelliklerin belirlenmesinde etkilidir.
+Sınıflar arasındaki farkı maksimize ederek iyi bir sınıflandırma performansı sunar. Özellikle şarap kalitesini belirleyen temel özelliklerin belirlenmesinde etkilidir.
 
 6.Naive Bayes:
-Metin sınıflandırma problemlerinde yaygın olarak kullanılır.büyük veri setlerinde iyi performans gösterir.
+Metin sınıflandırma problemlerinde yaygın olarak kullanılır. Büyük veri setlerinde iyi performans gösterir.
 
 7.Decision Tree (Karar Ağacı):
 Veriyi bölerek karar kuralları oluşturur ve kolay yorumlanabilir.
