@@ -24,6 +24,8 @@ Bir şarap verisi üzerinde çalışırken kullanılabilecek yöntemlerin belirl
 .Bu modelin kullanılarak şarap kalitesini belirleyen önemli özelliklerin yorumlanması.
 
 Kullanılan Modeller
+
+
 1.AdaBoost (Adaptive Boosting):
 Zayıf öğrenicileri güçlü bir modele dönüştürerek sınıflandırma doğruluğunu artırmak için kullanılır. Özellikle dengesiz veri setlerinde performansı artırabilir.
 
