@@ -5,7 +5,7 @@ Elde edilen sonuçlar ve bu sonuçlar ile ilgili yorumlar aşağıda sunulmuştu
 
 Bu grafikte, Skoru 90'dan düşük olan şarapların (Diagnose = 0) belirli özelliklerin frekansı gösterilmektedir. Bu tür şaraplar genellikle "FINISH" ve "FRUIT" tatlarıyla öne çıkarken, ağır ve yoğun yapıdan ziyade hafif ve orta gövdeli bir yapı sergilerler. "CHERRY", "BLACKBERRY", "VANILLA" gibi spesifik tatlar ise daha az yaygındır.
 
-
+![sdasdada](https://github.com/SETOsfk/wine_analysis/assets/110775241/5003fc0c-11e7-4f81-b388-17e324c19118)
 Şekil 1.2: 1 sınıfı için özellik frekansı
 
 Bu grafik, Skoru 90'dan yüksek olan şarapların tat ve yapı özelliklerini sunmaktadır. Bu tür şaraplar genellikle "FINISH" ve "GREAT" kalitede meyvemsi tatlar ile öne çıkarken, tam gövdeli ve zengin tatlara sahip olmaları da dikkate değerdir. "PLUM", "BLACKBERRY", "BLACK CURRANT" gibi spesifik meyve tatları, öne çıkan diğer özelliklerdir.
