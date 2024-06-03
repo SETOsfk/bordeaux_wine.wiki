@@ -1,2 +1,4 @@
-Bu rapor, 21. yüzyıl Bordeaux şaraplarını anlamak için gerekli tekniklerini kullanarak yapılan kapsamlı bir çalışmayı sunmaktadır. Bordeaux, Fransa'nın en ünlü şarap bölgesi olarak kabul edilir ve dünya çapında büyük bir şöhrete sahiptir. Bu çalışmada, 2000-2016 yılları arasında üretilen Bordeaux şaraplarını içeren veri seti incelenmiştir. Elde edilen sonuçlar ve bu sonuçlar ile ilgili yorumlar aşağıda sunulmuştur.
+Elde edilen sonuçlar ve bu sonuçlar ile ilgili yorumlar aşağıda sunulmuştur.
 
+![WhatsApp Image 2024-06-03 at 13 28 22](https://github.com/SETOsfk/wine_analysis/assets/151175457/0059e7a1-1664-4fd0-a864-810839c66828)
+şekil(1.1): 0 sınıfı için özellik frekansı
