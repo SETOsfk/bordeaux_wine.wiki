@@ -8,7 +8,7 @@ Bordeaux şaraplarının 2000-2016 yılları arasındaki incelemelerinin toplanm
 İncelemelerin Wine Spectator'dan(bir amerikan şarap dergisi) toplanması ve metin tabanlı yorumların sayısal verilere dönüştürülmesi. Verilerin "computational wine wheel" (hesaplamalı şarap çarkı) kullanılarak makine diline dönüştürülmesi. Eğer ki inceleme metni değeri içeriyorsa "1" içermiyorsa "0" olarak işaretlenmiştir.
 
 ![Understanding_21st_Century_Bordeaux_Wines_from_Win](https://github.com/SETOsfk/wine_analysis/assets/110775241/602a9620-8ae6-4b42-b4ec-a8bb18272a2d)
-
+Şekil 1.1: İncelemelerin makine diline dönüştürülmesi.
 
 1.2 Veri Bölme ve Değişken seçimi:
 RFI yöntemi ile önemli değişkenlerin seçilmesi sağlandı sütun sayısı büyük bir oranda azaldı.
@@ -55,8 +55,10 @@ Bu modeller, Bordeaux şaraplarının kalite tahmini ve karakterizasyonu için k
 Verilerin analizi için Rstudio 4.3.3, PositCloud 4.3.3 ve Github kullanılmıştır. Öncelikle değişken dönüşümü yapılmıştır. Bunun için Rstudio'da bulunan "tidyr" paketinden yararlanılmıştır. Sonrasında boyut indirgeme işlemi RFI paketi ile gerçekleştirilmiştir ardından 1 ve 0 sınıflarında oluşan denge sorunu oversampling ve undersampling'in birleşimi olan "both" metodu ile giderilmiştir. Bu yöntem; azınlık sınıfı için sentetik veriler üretirken çoğunluk sınıfındaki örnek sayısını azaltarak sınıfları dengeler. Sonrasında 1.3 ve 2. kısımda verilen yöntemler veri uygulanıp sonuçlar elde edilmiştir.
 
 ![image](https://github.com/SETOsfk/wine_analysis/assets/110775241/d17ea126-b0b8-4581-92aa-5861ae80e6ac)
-![image](https://github.com/SETOsfk/wine_analysis/assets/110775241/eecfa132-befa-4b3c-be03-4148a1000198)
+Şekil 3.1: Sınıflardaki dengesizlik giderilmeden önce oranlar.
 
+![image](https://github.com/SETOsfk/wine_analysis/assets/110775241/eecfa132-befa-4b3c-be03-4148a1000198)
+Şekil 3.2: Sınıflardaki dengesizlik giderildikten sonra oranlar.
 
 
 
