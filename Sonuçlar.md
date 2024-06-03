@@ -72,6 +72,8 @@ Random Forest Modeli İçin Değişken Önem Düzeyleri
 Analizler sonucunda, Random Forest modeli, hem genel performansı hem de değişken önem düzeyleri açısından en iyi sonuçları vermiştir. Modelin kullanımı, şarap kalitesinin doğru ve güvenilir bir şekilde sınıflandırılmasını sağlar.
 
 Karar:
+
+
 Bu araştırmada incelenen veri seti; 2000 ve 2016 arasında üretilen Tüm Bordeaux şaraplarını içeriyor
 Şarap incelemelerine dayanarak şarap kalitesi tahmini yapmak için Naïve Bayes, SVM, ADABOOST, Lojistik Regresyon, GBM, LDA ve Rastgele Orman sınıflandırıcısını kullandık. Genel olarak tüm yöntemler işe yarıyor ancak RF yöntemi en iyi sonucu vermektedir.
 ALL BordeauxŞarap. Ayrıca Naïve Bayes sınıflandırıcısını kullanmanın avantajıyla şunları bulmayı başardık:
