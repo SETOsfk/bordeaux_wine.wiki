@@ -54,6 +54,10 @@ Bu modeller, Bordeaux şaraplarının kalite tahmini ve karakterizasyonu için k
 
 Verilerin analizi için Rstudio 4.3.3, PositCloud 4.3.3 ve Github kullanılmıştır. Öncelikle değişken dönüşümü yapılmıştır. Bunun için Rstudio'da bulunan "tidyr" paketinden yararlanılmıştır. Sonrasında boyut indirgeme işlemi RFI paketi ile gerçekleştirilmiştir ardından 1 ve 0 sınıflarında oluşan denge sorunu oversampling ve undersampling'in birleşimi olan "both" metodu ile giderilmiştir. Bu yöntem; azınlık sınıfı için sentetik veriler üretirken çoğunluk sınıfındaki örnek sayısını azaltarak sınıfları dengeler. Sonrasında 1.3 ve 2. kısımda verilen yöntemler veri uygulanıp sonuçlar elde edilmiştir.
 
+![image](https://github.com/SETOsfk/wine_analysis/assets/110775241/d17ea126-b0b8-4581-92aa-5861ae80e6ac)
+![image](https://github.com/SETOsfk/wine_analysis/assets/110775241/eecfa132-befa-4b3c-be03-4148a1000198)
+
+
 
 
 
