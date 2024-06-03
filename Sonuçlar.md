@@ -75,3 +75,5 @@ Analizler sonucunda, Random Forest modeli, hem genel performansı hem de değiş
 
 
 
+
+
