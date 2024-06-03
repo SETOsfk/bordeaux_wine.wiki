@@ -75,11 +75,7 @@ Karar:
 
 
 Bu araştırmada incelenen veri seti; 2000 ve 2016 arasında üretilen Tüm Bordeaux şaraplarını içeriyor
-Şarap incelemelerine dayanarak şarap kalitesi tahmini yapmak için Naïve Bayes, SVM, ADABOOST, Lojistik Regresyon, GBM, LDA ve Rastgele Orman sınıflandırıcısını kullandık. Genel olarak tüm yöntemler işe yarıyor ancak RF yöntemi en iyi sonucu vermektedir.
-ALL BordeauxŞarap. Ayrıca Naïve Bayes sınıflandırıcısını kullanmanın avantajıyla şunları bulmayı başardık:
-21. yüzyıl klasiği ve olağanüstü Bordeaux'ya yönelik önemli şarap özellikleri/nitelikleri
-şaraplar. Şekil 1.1 ve 1.2'deki ortak özellikler listesi, şaraptaki genel şarap özelliklerini tanımlar.
- Şekil 3.1 de ise modelin sonucuna etkiyen özellikler gösterilmiştir. 90+ (90–) şarapların özellikleri. Bu özellikler/nitelikler üreticilerin ürün kalitesini geliştirmelerine yardımcı olabilir. Şarap yapım süreci sırasında,
+Şarap incelemelerine dayanarak şarap kalitesi tahmini yapmak için Naïve Bayes, SVM, ADABOOST, Lojistik Regresyon, GBM, LDA ve Rastgele Orman sınıflandırıcısını kullandık. Genel olarak tüm yöntemler işe yarıyor ancak RF yöntemi en iyi sonucu vermektedir. Şekil 1.1 ve 1.2'deki ortak özellikler listesi, şaraptaki genel özellikleri tanımlar. Şekil 3.1 de ise modelin sonucuna etkiyen özellikler gösterilmiştir. 90+, (89–) şarapların özellikleri. Bu özellikler/nitelikler üreticilerin ürün kalitesini geliştirmelerine yardımcı olabilir. Şarap yapım süreci sırasında,
 şaraplarının kalitesi, istenen veya istenmeyen özelliklerin konsantre edilmesine veya seyreltilmesine olanak tanır.
 
 
