@@ -52,6 +52,7 @@ Genel Performans
 Sınıflandırma Ölçütleri
 Duyarlılık (Sensitivity): %86.17
  * Gerçek pozitifleri doğru tespit etme oranıdır.
+
 Özgüllük (Specificity): %75.07
  * Gerçek negatifleri doğru tespit etme oranıdır.
 
